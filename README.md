@@ -1,12 +1,12 @@
 # clipglass
-
+ 
 Správce schránky, emoji, speciálních znaků a vlastních zkratek pro Windows 11. Nahrazuje **Win+V** a **Win+.** a má skleněný vzhled s neonem, který si můžeš upravit.
-
+ 
 Postaveno na [Tauri 2](https://tauri.app/) (Rust + TypeScript). Všechna data zůstávají v tvém počítači.
-
+ 
 ## Co umí
-
-- **Historie schránky**: text a obrázky, hledání (toleruje překlepy a dívá se i na části slov), oblíbené v kategoriích (řadí se přetažením).
+ 
+- **Historie schránky**: text a obrázky, hledání (toleruje překlepy a dívá se i na části slov), oblíbené v kategoriích (řadí se přetažením). Obrázky se ukládají do složky vedle databáze s limity na velikost a počet, oblíbené se nikdy nemažou.
 - **Emoji** s českými názvy a vyhledáváním.
 - **Speciální znaky** rozdělené do skupin, s vyhledáváním.
 - **Zkratky**: napíšeš `jméno` a vloží se zvolený text.
@@ -15,43 +15,44 @@ Postaveno na [Tauri 2](https://tauri.app/) (Rust + TypeScript). Všechna data z�
 - **Soukromí**: pozastavení sledování (tray nebo tlačítko), ignorované aplikace, názvy oken a slova, automatické mazání starých položek, limity velikosti a počtu.
 - **Vzhled**: vestavěné motivy (výchozí neon sklo, Windows 11, Web), vlastní CSS a [online editor vzhledu](https://misak750.github.io/clipglass/).
 - Moduly lze jednotlivě vypnout a každý má vlastní zkratku. Aplikace běží v tray, umí spuštění s Windows.
-
+ 
 ## Instalace
-
+ 
 1. Otevři [Releases](https://github.com/MiSaK750/clipglass/releases) a stáhni `clipglass_*_x64-setup.exe`.
 2. Spusť instalátor.
-
+ 
 Instalátor zatím není podepsaný, takže Windows SmartScreen může zobrazit varování. Klikni na **Další informace → Přesto spustit**.
-
+ 
 ## Ovládání
-
+ 
 | Zkratka | Co dělá |
 | --- | --- |
 | `Alt+V` | historie schránky |
 | `Alt+.` | emoji |
-
+ 
 Speciální znaky a Zkratky nemají výchozí zkratku. Nastavíš ji v **Nastavení → Moduly**.
-
+ 
 V okně: šipky, `Enter` (vložit), `Tab` (přepnutí záložky), `Esc` (zavřít). Psaním se hledá. `Ctrl+Shift+Backspace` vrátí výchozí vzhled, kdyby tě vlastní CSS zablokovalo.
-
+ 
 ## Data a soukromí
-
+ 
 - Nastavení je v `%APPDATA%\com.misak750.clipglass\settings.json`.
 - Databáze s historií je tamtéž, nebo v cestě, kterou nastavíš. Historii lze držet jen v paměti, pak se po vypnutí smaže.
 - Aplikace nepřipojuje nic k internetu.
 - Tlačítko Zkopírovat u obnovovacího klíče ho nezapíše do historie. Vestavěnou historii Windows (Win+V) ale spravuje systém, vypni ji, pokud ji nechceš.
-
+ 
 ## Omezení
-
+ 
 - Pouze Windows 11.
 - Hry v exkluzivním celoobrazovkovém režimu okno skryjí.
 - V režimu bez převzetí fokusu se v hledání neskládají mrtvé klávesy (např. čárka s písmenem).
 - Hra, která čte klávesnici nebo myš přímo (raw input), může vstup vidět i při zapnutém režimu bez fokusu.
-
+ 
 ## Editor vzhledu
-
+ 
 [misak750.github.io/clipglass](https://misak750.github.io/clipglass/) je samostatná stránka bez instalace. Vzhled (CSS) si v ní upravíš a živě uvidíš, pak ho vložíš do aplikace. Obsahuje i nápovědu, kterou můžeš dát AI, aby ti CSS napsala.
-
+ 
 ## Licence
-
-[MIT](LICENSE) © MiSaK750
+ 
+clipglass je zdarma, můžeš ho používat osobně i komerčně a šířit neupravený instalátor. Nesmí se upravovat, dekompilovat ani prodávat. Celé znění je v souboru [LICENSE](LICENSE). © MiSaK750
+ 
